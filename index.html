@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>FutureTech Learning Zone</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" /> 
+<!-- Vanta.js + Three.js CDN -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r121/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.waves.min.js"></script>
+</head>
+<body>
+<div id="vanta-bg"></div>
+<!-- Navigation Bar -->
+<nav class="navbar">
+  <div class="logo">FutureTech</div>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#courses">Courses</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+  <!-- Header / Hero -->
+  <section class="hero glass" id="home" data-aos="fade-up">
+    <h1>Welcome to FutureTech Learning Zone</h1>
+    <p>Empowering the Future through Technology</p>
+    <a href="#contact" class="btn">Get Started</a>
+  </section>
+
+
+  <!-- About -->
+  <section class="about gradient-bg" id="about" data-aos="fade-right">
+    <h2>About Us</h2>
+    <p>FutureTech is KKR’s leading learning zone where young minds dive into the world of coding, robotics, and future-ready skills.</p>
+    <ul>
+      <li>✅ Interactive Classes</li>
+      <li>✅ Certified Trainers</li>
+      <li>✅ Project-Based Learning</li>
+      <li>✅ Friendly Environment</li>
+    </ul>
+  </section>
+<section class="features" id="features">
+  <h2 data-aos="fade-up">Our Key Features</h2>
+  <div class="feature-grid">
+
+    <div class="feature" data-aos="fade-up" data-aos-delay="200">
+      <img src="https://img.icons8.com/color/96/source-code.png" alt="Hands-On Learning" />
+      <h3>Hands-On Learning</h3>
+      <p>Project-based workshops that build real skills.</p>
+    </div>
+
+    <div class="feature" data-aos="fade-up" data-aos-delay="400">
+      <img src="https://img.icons8.com/color/96/classroom.png" alt="Certified Trainers" />
+      <h3>Certified Trainers</h3>
+      <p>Industry professionals guiding every step.</p>
+    </div>
+
+    <div class="feature" data-aos="fade-up" data-aos-delay="600">
+      <img src="https://img.icons8.com/color/96/conference-call.png" alt="Small Classes" />
+      <h3>Small Classes</h3>
+      <p>Personal attention in groups of max 10 students.</p>
+    </div>
+
+  </div>
+</section>
+  <!-- Courses -->
+  <section class="courses image-bg" id="courses" data-aos="fade-left">
+    <h2>Courses We Offer</h2>
+    <ul>
+      <li>💻 Coding for Kids (Scratch, Python)</li>
+      <li>🤖 Robotics & Arduino</li>
+      <li>📱 App Development</li>
+      <li>🌐 Web Development (HTML, CSS, JS)</li>
+      <li>🎮 Game Design</li>
+      <li>🧠 AI & Machine Learning for Beginners</li>
+    </ul>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="testimonials gradient-bg" id="testimonials" data-aos="fade-up">
+    <h2>What Parents & Students Say</h2>
+    <div class="testimonial-list">
+      <div class="testimonial">
+        <p>“My son loved the robotics class! Very interactive and fun.”</p>
+        <span>— Priya, Parent</span>
+      </div>
+      <div class="testimonial">
+        <p>“Learned more here in one month than in my school’s computer class!”</p>
+        <span>— Rohan, 12 y/o Student</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact glass" id="contact" data-aos="zoom-in">
+    <h2>Contact Us</h2>
+    <p>📍 Sector 5, KKR</p>
+    <p>📞 +91-9863561480</p>
+    <p>📧 futuretechkkr@gmail.com</p>
+  </section>
+  <!-- Footer -->
+<footer class="site-footer" data-aos="fade-up">
+  <div class="footer-container">
+
+    <div class="footer-info">
+      <h3>FutureTech Learning Zone</h3>
+      <p>Sector 5, KKR</p>
+      <p>📞 +91-9863561480</p>
+      <p>📧 futuretechkkr@gmail.com</p>
+    </div>
+
+    <div class="footer-social">
+      <a href="https://facebook.com" target="_blank" aria-label="Facebook">
+        <img src="https://img.icons8.com/fluency/48/facebook.png" alt="Facebook Icon" />
+        <span>Facebook</span>
+      </a>
+      <a href="https://instagram.com" target="_blank" aria-label="Instagram">
+        <img src="https://img.icons8.com/fluency/48/instagram-new.png" alt="Instagram Icon" />
+        <span>Instagram</span>
+      </a>
+      <a href="https://twitter.com" target="_blank" aria-label="Twitter">
+        <img src="https://img.icons8.com/fluency/48/twitter.png" alt="Twitter Icon" />
+        <span>Twitter</span>
+      </a>
+    </div>
+
+  </div>
+
+  <p class="footer-copy">© 2025 FutureTech Learning Zone. All rights reserved.</p>
+</footer>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init();
+  </script>
+<script>
+  function toggleMenu() {
+    console.log("🔀 toggleMenu called");   // ← debug log
+    const navLinks = document.getElementById("navLinks");
+    navLinks.classList.toggle("show");
+    console.log("Classes now:", navLinks.className);
+  }
+</script>
+<button id="backTop" title="Back to top">↑</button>
+<script>
+  const btn = document.getElementById('backTop');
+  window.addEventListener('scroll', () => {
+    btn.style.display = window.scrollY > 300 ? 'block' : 'none';
+  });
+  btn.addEventListener('click', () => window.scrollTo({ top:0, behavior:'smooth' }));
+</script>
+<script>
+  // Highlight nav link on scroll
+  const sections = document.querySelectorAll('section[id]');
+  const navLinks = document.querySelectorAll('.nav-links a');
+  window.addEventListener('scroll', () => {
+    let fromTop = window.scrollY + 100;
+    sections.forEach(sec => {
+      if (sec.offsetTop <= fromTop && sec.offsetTop + sec.offsetHeight > fromTop) {
+        navLinks.forEach(link => {
+          link.classList.toggle('active', link.getAttribute('href') === '#' + sec.id);
+        });
+      }
+    });
+  });
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r121/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.waves.min.js"></script>
+<script>
+  VANTA.WAVES({
+    el: "#vanta-bg",
+    mouseControls: true,
+    touchControls: true,
+    minHeight: 200.0,
+    minWidth: 200.0,
+    scale: 1.0,
+    scaleMobile: 1.0,
+    color: 0x1a73e8,
+    shininess: 50.0,
+    waveHeight: 20.0,
+    waveSpeed: 1.0,
+    zoom: 0.85
+  });
+</script>
+
+</body>
+</html>
